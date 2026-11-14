@@ -15,7 +15,6 @@
 </div>
 
 
-
 ## 📖 Table of Contents
 
 - [About The Repository](#-about-the-repository)
@@ -46,7 +45,6 @@ Each project:
 - Is licensed under **Creative Commons Attribution 4.0 International**
 
 ---
-
 
 ## 🗂️ Projects
 
