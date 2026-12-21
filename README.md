@@ -15,7 +15,8 @@
 </div>
 
 
-## 📖 Table of Contents
+
+## 📖 Table of Content
 
 - [About The Repository](#-about-the-repository)
 - [Projects](#-projects)
